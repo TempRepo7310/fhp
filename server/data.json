@@ -19,7 +19,7 @@
   "users": [
     {
       "id": 1,
-      "email": "admin@duralux.com",
+      "email": "admin@gmail.com",
       "password_hash": "__PLAINTEXT__123456",
       "first_name": "Super",
       "last_name": "Admin",
@@ -75,6 +75,26 @@
       "locked_until": null,
       "created_at": "2025-12-11T14:02:43.557Z",
       "updated_at": "2025-12-11T14:02:43.557Z",
+      "deleted_at": null
+    },
+    {
+      "id": 4,
+      "email": "temp@gmail.com",
+      "password_hash": "__PLAINTEXT__temp@823",
+      "first_name": "temp hospital",
+      "last_name": "Admin",
+      "phone": "123456789",
+      "role_id": 2,
+      "hospital_id": 4,
+      "status": "active",
+      "is_blocked": 0,
+      "block_reason": null,
+      "blocked_at": null,
+      "last_login": null,
+      "login_attempts": 0,
+      "locked_until": null,
+      "created_at": "2025-12-11T14:38:41.227Z",
+      "updated_at": "2025-12-11T14:38:41.227Z",
       "deleted_at": null
     }
   ],
@@ -143,13 +163,34 @@
       "created_at": "2025-12-11T14:02:43.556Z",
       "updated_at": "2025-12-11T14:02:43.556Z",
       "generated_password": "hospital@451"
+    },
+    {
+      "id": 4,
+      "name": "tempporary hospital",
+      "email": "temp@gmail.com",
+      "phone": "123456789",
+      "address": "Obra Sonebhdra\nBilli",
+      "city": "Obra",
+      "state": "Uttar Pradesh",
+      "zipcode": "231219",
+      "country": "India",
+      "license_number": "13424",
+      "beds_count": 244,
+      "status": "blocked",
+      "is_blocked": 1,
+      "blocked_reason": "Admin action",
+      "blocked_at": "2025-12-11T14:39:14.122Z",
+      "onboarded_at": "2025-12-11T14:38:41.227Z",
+      "created_at": "2025-12-11T14:38:41.227Z",
+      "updated_at": "2025-12-11T14:39:14.124Z",
+      "generated_password": "temp@823"
     }
   ],
   "patients": [
     {
       "id": 1,
-      "first_name": "Abhishekk",
-      "last_name": "Pandey",
+      "first_name": "xyz",
+      "last_name": "abc",
       "email": "patient@gmail.com",
       "phone": "1234567890",
       "age": "24",
@@ -160,12 +201,12 @@
       "zipcode": "231219",
       "country": "India",
       "hospital_id": "1",
-      "generated_password": "abhishek@910",
-      "password_hash": "__PLAINTEXT__abhishek@910",
+      "generated_password": "xyz@910",
+      "password_hash": "__PLAINTEXT__xyz@910",
       "status": "active",
       "is_blocked": 0,
       "created_at": "2025-12-11T12:28:48.774Z",
-      "updated_at": "2025-12-11T12:44:36.780Z",
+      "updated_at": "2025-12-11T14:40:31.478Z",
       "deleted_at": null
     }
   ],

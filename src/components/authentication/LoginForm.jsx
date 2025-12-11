@@ -70,7 +70,7 @@ const LoginForm = ({ registerPath, resetPath }) => {
                     <button disabled={loading} type="submit" className="btn btn-lg btn-primary w-100">{loading ? 'Signing in...' : 'Login'}</button>
                 </div>
             </form>
-            <div className="w-100 mt-5 text-center mx-auto">
+            {/* <div className="w-100 mt-5 text-center mx-auto">
                 <div className="mb-4 border-bottom position-relative"><span className="small py-1 px-3 text-uppercase text-muted bg-white position-absolute translate-middle">or</span></div>
                 <div className="d-flex align-items-center justify-content-center gap-2">
                     <a href="#" className="btn btn-light-brand flex-fill" data-toggle="tooltip" data-title="Login with Facebook">
@@ -83,11 +83,11 @@ const LoginForm = ({ registerPath, resetPath }) => {
                         <FiGithub size={16} className='text' />
                     </a>
                 </div>
-            </div>
-            <div className="mt-5 text-muted">
+            </div> */}
+            {/* <div className="mt-5 text-muted">
                 <span> Don't have an account?</span>
                 <Link href={registerPath} className="fw-bold"> Create an Account</Link>
-            </div>
+            </div> */}
         </>
     )
 }

@@ -45,7 +45,7 @@ export default function PatientLogin() {
             className="d-inline-flex align-items-center justify-content-center bg-primary-soft rounded-circle mb-3"
             style={{ width: "70px", height: "70px" }}
           >
-            <FiActivity size={32} className="text-primary" />
+            <img src="/images/logo1.png" alt="Logo" className="" />
           </div>
         </div>
 

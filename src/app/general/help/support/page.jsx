@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Container, Row, Col, Card, Button, Form, Badge } from 'react-bootstrap';
+import { Container, Row, Col, Card, Button, Badge } from 'react-bootstrap';
 import { Plus, MessageCircle, Clock } from 'lucide-react';
 
 export default function SupportPage() {
@@ -11,12 +11,35 @@ export default function SupportPage() {
     { id: 'TK003', subject: 'Account Access Problem', status: 'resolved', priority: 'low', created: '2025-01-10', lastUpdate: '2025-01-12' },
   ]);
 
-  const getPriorityColor = (priority) => {\n    return priority === 'high' ? 'danger' : priority === 'medium' ? 'warning' : 'info';\n  };\n\n  const getStatusColor = (status) => {\n    return status === 'open' ? 'danger' : status === 'in-progress' ? 'warning' : 'success';\n  };
+
+  const getPriorityColor = (priority) => {
+    return priority === 'high'
+      ? 'danger'
+      : priority === 'medium'
+      ? 'warning'
+      : 'info';
+  };
+
+  const getStatusColor = (status) => {
+    return status === 'open'
+      ? 'danger'
+      : status === 'in-progress'
+      ? 'warning'
+      : 'success';
+  };
 
   return (
     <Container fluid className="py-5">
       <Row className="mb-4">
-        <Col><h1 className="mb-4">💬 Customer Support</h1></Col>\n        <Col className=\"text-end\">\n          <Button variant=\"primary\"><Plus size={18} className=\"me-2\" /> Create Ticket</Button>\n        </Col>\n      </Row>
+        <Col>
+          <h1 className="mb-4">💬 Customer Support</h1>
+        </Col>
+        <Col className="text-end">
+          <Button variant="primary">
+            <Plus size={18} className="me-2" /> Create Ticket
+          </Button>
+        </Col>
+      </Row>
 
       <Row className="mb-4">
         <Col md={6} lg={3} className="mb-3">
@@ -27,6 +50,7 @@ export default function SupportPage() {
             </Card.Body>
           </Card>
         </Col>
+
         <Col md={6} lg={3} className="mb-3">
           <Card className="shadow-sm text-center">
             <Card.Body>
@@ -35,6 +59,7 @@ export default function SupportPage() {
             </Card.Body>
           </Card>
         </Col>
+
         <Col md={6} lg={3} className="mb-3">
           <Card className="shadow-sm text-center">
             <Card.Body>
@@ -43,6 +68,7 @@ export default function SupportPage() {
             </Card.Body>
           </Card>
         </Col>
+
         <Col md={6} lg={3} className="mb-3">
           <Card className="shadow-sm text-center">
             <Card.Body>
@@ -57,6 +83,7 @@ export default function SupportPage() {
         <Card.Header>
           <Card.Title className="mb-0">Support Tickets</Card.Title>
         </Card.Header>
+
         <Card.Body>
           <div className="list-group">
             {tickets.map((ticket) => (
@@ -67,13 +94,22 @@ export default function SupportPage() {
                     <small className="text-muted">Ticket ID: {ticket.id}</small>
                   </div>
                   <div className="text-end">
-                    <Badge bg={getStatusColor(ticket.status)} className="me-2">{ticket.status.toUpperCase()}</Badge>
-                    <Badge bg={getPriorityColor(ticket.priority)}>{ticket.priority.toUpperCase()}</Badge>
+                    <Badge bg={getStatusColor(ticket.status)} className="me-2">
+                      {ticket.status.toUpperCase()}
+                    </Badge>
+                    <Badge bg={getPriorityColor(ticket.priority)}>
+                      {ticket.priority.toUpperCase()}
+                    </Badge>
                   </div>
                 </div>
+
                 <div className="d-flex gap-3">
-                  <small className="text-muted"><Clock size={14} className="me-1 d-inline" /> Created: {ticket.created}</small>
-                  <small className="text-muted"><MessageCircle size={14} className="me-1 d-inline" /> Updated: {ticket.lastUpdate}</small>
+                  <small className="text-muted">
+                    <Clock size={14} className="me-1 d-inline" /> Created: {ticket.created}
+                  </small>
+                  <small className="text-muted">
+                    <MessageCircle size={14} className="me-1 d-inline" /> Updated: {ticket.lastUpdate}
+                  </small>
                 </div>
               </div>
             ))}
