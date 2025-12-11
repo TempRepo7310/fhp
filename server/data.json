@@ -1,0 +1,44 @@
+{
+  "roles": [
+    {
+      "id": 1,
+      "name": "SuperAdmin",
+      "description": "Super Administrator - Full system access"
+    },
+    {
+      "id": 2,
+      "name": "Hospital",
+      "description": "Hospital Admin - Hospital management access"
+    },
+    {
+      "id": 3,
+      "name": "Doctor",
+      "description": "Doctor - Limited access to assigned hospital and patients"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@duralux.com",
+      "password_hash": "__PLAINTEXT__123456",
+      "first_name": "Super",
+      "last_name": "Admin",
+      "phone": null,
+      "role_id": 1,
+      "hospital_id": null,
+      "status": "active",
+      "is_blocked": 0,
+      "block_reason": null,
+      "blocked_at": null,
+      "last_login": null,
+      "login_attempts": 0,
+      "locked_until": null,
+      "created_at": "2025-12-07T16:07:11.446Z",
+      "updated_at": "2025-12-07T16:07:11.446Z",
+      "deleted_at": null
+    }
+  ],
+  "hospitals": [],
+  "tokens": [],
+  "audit_logs": []
+}
