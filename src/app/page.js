@@ -12,8 +12,10 @@ import LatestLeads from '@/components/widgetsTables/LatestLeads'
 import TeamProgress from '@/components/widgetsList/Progress'
 import { projectsDataTwo } from '@/utils/fackData/projectsDataTwo'
 import DuplicateLayout from './duplicateLayout'
+import { redirect } from "next/navigation";
 
 const Home = () => {
+  //  redirect("/authentication/login/minimal");
   return (
     <DuplicateLayout>
       <PageHeader >

@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Container, Row, Col, Card, Button, Table, Badge } from 'react-bootstrap';
 import { Plus, Edit2, Trash2, Lock, Unlock } from 'lucide-react';
+import DuplicateLayout from '@/app/duplicateLayout';
 
 export default function DoctorsPage() {
   const [doctors, setDoctors] = useState([
@@ -12,6 +13,7 @@ export default function DoctorsPage() {
   ]);
 
   return (
+    <DuplicateLayout>
     <Container fluid className="py-5">
       <Row className="mb-4">
         <Col><h1 className="mb-4">👨‍⚕️ Doctors Management</h1></Col>
@@ -57,5 +59,6 @@ export default function DoctorsPage() {
         </Card.Body>
       </Card>
     </Container>
+    </DuplicateLayout>
   );
 }

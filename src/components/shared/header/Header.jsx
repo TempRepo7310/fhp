@@ -172,8 +172,8 @@ const Header = () => {
                 <!--! [Start] Header Right !--> */}
                 <div className="header-right ms-auto">
                     <div className="d-flex align-items-center">
-                        <SearchModal />
-                        <LanguagesModal />
+                        {/* <SearchModal /> */}
+                        {/* <LanguagesModal /> */}
                         <div className="nxl-h-item d-none d-sm-flex" >
                             <div className="full-screen-switcher">
                                 <span className="nxl-head-link me-0">
@@ -190,8 +190,8 @@ const Header = () => {
                                 <FiSun size={20} />
                             </div>
                         </div>
-                        <TimesheetsModal />
-                        <NotificationsModal />
+                        {/* <TimesheetsModal /> */}
+                        {/* <NotificationsModal /> */}
                         <ProfileModal />
                     </div>
                 </div>

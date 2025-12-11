@@ -96,7 +96,7 @@ const ProfileModal = () => {
                     <span>Account Settings</span>
                 </a>
                 <div className="dropdown-divider"></div>
-                <a href="./auth-login-minimal.html" className="dropdown-item">
+                <a href="/authentication/login/minimal" className="dropdown-item">
                     <i> <FiLogOut /></i>
                     <span>Logout</span>
                 </a>
